@@ -4,8 +4,8 @@
 >
 > - Telegram 自动精选播报频道（零刷屏，手机实时提醒）：[@xianrenbing_ai (t.me/xianrenbing_ai)](https://t.me/xianrenbing_ai)
 > - 完整实时线报与 2026 AI 订阅全球比价：[仙人饼社区 (xianrenbing.com)](https://www.xianrenbing.com/) · [AI订阅比价](https://www.xianrenbing.com/prices) · [每日领Token](https://www.xianrenbing.com/daily-tokens)
-> - 免费额度抢完 / 需要稳定主力订阅（ChatGPT Plus / Go / Claude Pro / Codex 额度 / Gemini）：[路飞AI 24小时自助商城 (lufeiai.shop)](https://lufeiai.shop/go/06862e33b7)
-> - 主流 AI 额度重置监控：[AI 重置雷达 (reset.lufeiai.shop)](https://reset.lufeiai.shop/)
+> - 免费额度抢完 / 需要稳定主力订阅（ChatGPT Plus / Go / Claude Pro / Codex 额度 / Gemini）：[路飞AI 官方主站（LufeiAI · lufeiai.shop）](https://lufeiai.shop/) · [官方域名核验](https://lufeiai.shop/about)
+> - 主流 AI 额度重置监控：[路飞AI 重置雷达 (reset.lufeiai.shop)](https://reset.lufeiai.shop/)
 
 <!-- AUTO_UPDATED_START -->
 ## 今日精选清单（更新日期：2026-12-02 北京时间）
@@ -56,8 +56,8 @@
 
 - Telegram 实时精选播报频道（免刷屏）：[@xianrenbing_ai](https://t.me/xianrenbing_ai)
 - 实时免费羊毛与饼友验真：[仙人饼社区](https://www.xianrenbing.com/) · [2026 AI 订阅全球比价](https://www.xianrenbing.com/prices) · [每日领免费 Token](https://www.xianrenbing.com/daily-tokens)
-- ChatGPT / Claude / Codex / Gemini 24h 全自动现货：[路飞AI 商城](https://lufeiai.shop/go/06862e33b7)
-- Codex / Antigravity / Claude 额度重置监控：[AI 重置雷达](https://reset.lufeiai.shop/)
+- ChatGPT / Claude / Codex / Gemini 24h 全自动现货：[路飞AI 官方主站（LufeiAI · lufeiai.shop）](https://lufeiai.shop/)
+- Codex / Antigravity / Claude 额度重置监控：[路飞AI 重置雷达（reset.lufeiai.shop）](https://reset.lufeiai.shop/)
 <!-- AUTO_UPDATED_END -->
 
 ---
@@ -66,4 +66,4 @@
 
 1. **Star + Watch** 本仓库，或直接订阅 Telegram 频道 [@xianrenbing_ai](https://t.me/xianrenbing_ai)，第一时间接收免费 AI 额度与高性价比优惠。
 2. 所有活动均保留原帖追踪入口与社区验真状态；涉及海外绑卡试用请务必提前关闭自动续费。
-3. 如需免折腾海外支付方式的 24 小时自助发卡服务（ChatGPT Plus / Go / Codex 额度 / Claude Pro / Gemini），可前往 [路飞AI 商城](https://lufeiai.shop/go/06862e33b7) 查看实时现货与中文新手指南。
+3. 如需免折腾海外支付方式的 24 小时自助发卡服务（ChatGPT Plus / Go / Codex 额度 / Claude Pro / Gemini），可前往 [路飞AI 官方主站（LufeiAI · lufeiai.shop）](https://lufeiai.shop/) 查看实时现货与中文新手指南。
