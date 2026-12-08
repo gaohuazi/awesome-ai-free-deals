@@ -8,7 +8,7 @@
 > - 主流 AI 额度重置监控：[路飞AI 重置雷达 (reset.lufeiai.shop)](https://reset.lufeiai.shop/)
 
 <!-- AUTO_UPDATED_START -->
-## 今日精选清单（更新日期：2026-12-07 北京时间）
+## 今日精选清单（更新日期：2026-12-08 北京时间）
 
 本次共筛选 **28** 条高价值 AI 免费额度与优惠线报，按热度与国内可用性排序：
 
@@ -16,42 +16,37 @@
 
 | 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
 | --- | --- | --- | --- |
-| **【AI福利】Baseten 新工作区自动发放 Starter Credits 免费额度，支持 OpenAI 兼容 API 与开源模型部署** | 免费资源与试用活动：【AI福利】Baseten 新工作区自动发放 Starter Credits 免费额度，支持 OpenAI 兼容 API 与开源模型部署。涉及主题：开源项目、兼容性。信息与资格需结合发布日期及官方规则 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004168) |
-| **【AI模型】Fortytwo 免费开放 DeepSeek V4.1 Flash 1017，零余额可用且支持工具调用** | AI 模型与行业资讯：【AI模型】Fortytwo 免费开放 DeepSeek V4.1 Flash 1017，零余额可用且支持工具调用。涉及主题：上下文与长文本、兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-06 | [查看验真](https://www.xianrenbing.com/deal/1000004149) |
-| **【AI工具】Spero 语音 API 免费周：TTS 与语音转文字限时 0 元** | 免费资源与试用活动：【AI工具】Spero 语音 API 免费周：TTS 与语音转文字限时 0 元。涉及主题：语音处理。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004185) |
-| **【AI开发】Conductor 0.104.0 本地工作区免费接入 Meta Muse Ember 模型，无需订阅或 API Key** | AI 模型与行业资讯：【AI开发】Conductor 0.104.0 本地工作区免费接入 Meta Muse Ember 模型，无需订阅或 API Key。涉及主题：编程开发。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004181) |
-| **【AI前沿】SubQ 官方 API 限时 7 天免费调用 Savant 1.4，支持 400 万 Token 长上下文** | AI 模型与行业资讯：【AI前沿】SubQ 官方 API 限时 7 天免费调用 Savant 1.4，支持 400 万 Token 长上下文。涉及主题：上下文与长文本、模型推理、兼容性。信息与资格需结合发布日期及官方规则 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004163) |
+| **【AI资源】2026.12实测：8家平台免费AI API额度汇总（含DeepSeek V4.1、GLM-5.3、Gemini、Groq）** | 免费资源与试用活动：【AI资源】2026.12实测：8家平台免费AI API额度汇总（含DeepSeek V4.1、GLM-5.3、Gemini、Groq）。涉及主题：上下文与长文本、开源项目、兼容性。信息与资格需结合发 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004311) |
+| **【AI前沿】Fireworks 平台限时免费：Inkling 2 Small 与 GLM-5.3-Flash 模型微调训练开放** | 免费资源与试用活动：【AI前沿】Fireworks 平台限时免费：Inkling 2 Small 与 GLM-5.3-Flash 模型微调训练开放。涉及主题：模型推理。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004310) |
+| **【AI前沿】Crab AI 双12活动：Claude官渠1.2x起，OpenAI官渠0.07x起，赠5刀体验卡及DeepSeek免费额度** | 产品优惠信息：【AI前沿】Crab AI 双12活动：Claude官渠1.2x起，OpenAI官渠0.07x起，赠5刀体验卡及DeepSeek免费额度。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004302) |
+| **【AI开发】开源纯本地 DeepSeek Harness 任务看板插件，支持多模块拖拽与周报直出** | AI 模型与行业资讯：【AI开发】开源纯本地 DeepSeek Harness 任务看板插件，支持多模块拖拽与周报直出。涉及主题：上下文与长文本、开源项目、存储资源。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004300) |
+| **【AI福利】Crab AI 双 12 活动：Claude 官渠最低 1.2x 倍率，OpenAI 官渠 0.07x 起，送 5-10 刀体验额度** | 免费资源与试用活动：【AI福利】Crab AI 双 12 活动：Claude 官渠最低 1.2x 倍率，OpenAI 官渠 0.07x 起，送 5-10 刀体验额度。涉及主题：开源项目。信息与资格需结合发布日期及官方规则 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004296) |
+| **【AI前沿】Pika集成阿里HappyWan视频模型，12月20日前分档限时免费生成** | AI 模型与行业资讯：【AI前沿】Pika集成阿里HappyWan视频模型，12月20日前分档限时免费生成。涉及主题：视频应用。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004291) |
+| **【AI福利】腾讯云 TokenHub 免费体验包扩容：新增 MiMo-V2.6-Pro 等 3 款模型，新用户各领 100 万 Tokens** | 免费资源与试用活动：【AI福利】腾讯云 TokenHub 免费体验包扩容：新增 MiMo-V2.6-Pro 等 3 款模型，新用户各领 100 万 Tokens。涉及主题：多模态能力。信息与资格需结合发布日期及官方规则核 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004287) |
+| **【AI中转】RelayRouter 推出新人免费额度与 Gemini 4 模型大幅折扣，最高享 85% 优惠** | 产品优惠信息：【AI中转】RelayRouter 推出新人免费额度与 Gemini 4 模型大幅折扣，最高享 85% 优惠。涉及主题：兼容性、教育资格。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004272) |
 
 ### AI 编程与开源开发工具
 
 | 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
 | --- | --- | --- | --- |
-| **【AI开发工具】开源多智能体协作助手 Dudu，基于 DSH 聚合 Claude/Codex 等 Agent 并支持原生 APP 管理** | 开发工具与自动化项目：【AI开发工具】开源多智能体协作助手 Dudu，基于 DSH 聚合 Claude/Codex 等 Agent 并支持原生 APP 管理。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004186) |
-| **【极客开源】开源 Agent 技能包 opc-harness-skills：支持 Codex/Claude Code 快速建站与 SEO 自动化** | 开发工具与自动化项目：【极客开源】开源 Agent 技能包 opc-harness-skills：支持 Codex/Claude Code 快速建站与 SEO 自动化。涉及主题：开源项目、兼容性、退款事项、域名与加速。信 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004174) |
-| **【极客开源】开源项目Multigravity实现Google Antigravity移动端原生控制，支持E2EE加密与多节点中继** | 开发工具与自动化项目：【极客开源】开源项目Multigravity实现Google Antigravity移动端原生控制，支持E2EE加密与多节点中继。涉及主题：上下文与长文本、编程开发、开源项目。信息与资格需结合发布日 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004155) |
-| **【折扣特惠】ChatGPT Pro 首月特惠 $20 抵 $80 优惠，含 Codex 约 10 倍 Plus 额度** | 产品优惠信息：【折扣特惠】ChatGPT Pro 首月特惠 $20 抵 $80 优惠，含 Codex 约 10 倍 Plus 额度。涉及主题：续费事项。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004158) |
-| **【极客开源】GitStride：原生 GitHub Projects 客户端，支持跨仓库聚合与 PR 自动化状态流转** | 开发工具与自动化项目：【极客开源】GitStride：原生 GitHub Projects 客户端，支持跨仓库聚合与 PR 自动化状态流转。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004190) |
-| **【开源工具】开源桌面应用 Huma：实现多 AI 编程助手会话跨设备同步与全文检索** | 开发工具与自动化项目：【开源工具】开源桌面应用 Huma：实现多 AI 编程助手会话跨设备同步与全文检索。涉及主题：上下文与长文本、编程开发、开源项目、兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004182) |
-| **【AI开发工具】开源多端 Agent 工作台 Bambao 发布，支持跨平台与自动化任务执行** | AI 模型与行业资讯：【AI开发工具】开源多端 Agent 工作台 Bambao 发布，支持跨平台与自动化任务执行。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004169) |
-
-### AI 图像、视频与多模态
-
-| 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
-| --- | --- | --- | --- |
-| **【AI创作】Chroma Awards 第二季参赛礼包：Reactor $150 额度与 Hyper3D 月卡免费领取** | 免费资源与试用活动：【AI创作】Chroma Awards 第二季参赛礼包：Reactor $150 额度与 Hyper3D 月卡免费领取。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004178) |
+| **【AI开发工具】Kilo启动"Cursor Exodus"活动，企业版用户可免费兑换最高12个月Kilo Enterprise订阅** | 免费资源与试用活动：【AI开发工具】Kilo启动"Cursor Exodus"活动，企业版用户可免费兑换最高12个月Kilo Enterprise订阅。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004292) |
+| **【极客开源】AgyHub：基于 Go 与 React 的多机 Antigravity CLI 统一管理中枢** | 开发工具与自动化项目：【极客开源】AgyHub：基于 Go 与 React 的多机 Antigravity CLI 统一管理中枢。涉及主题：编程开发、开源项目、云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004279) |
+| **【实用工具】QuotaBar：极简 macOS 菜单栏工具，实时监控 Codex 与 Antigravity 额度** | 开发工具与自动化项目：【实用工具】QuotaBar：极简 macOS 菜单栏工具，实时监控 Codex 与 Antigravity 额度。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004278) |
+| **【开源工具】Pax Connect v1.0.2：Swift 6 原生 Mac 代理与 AI 用量监控，解决 Claude 封号与 Codex ** | 开发工具与自动化项目：【开源工具】Pax Connect v1.0.2：Swift 6 原生 Mac 代理与 AI 用量监控，解决 Claude 封号与 Codex 烧钱痛点。涉及主题：开源项目、域名与加速。信息与资格需 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004225) |
+| **【AI开发】Tickloop 发布跨 Agent 作品插件，实现 Claude Code 与 Codex 等工具间的文档无缝协作** | AI 模型与行业资讯：【AI开发】Tickloop 发布跨 Agent 作品插件，实现 Claude Code 与 Codex 等工具间的文档无缝协作。涉及主题：编程开发、兼容性、存储资源。信息与资格需结合发布日期及官方 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004288) |
+| **【AI开发】Codex Skill 调用语法更新：由斜杠命令改为美元符号触发** | AI 模型与行业资讯：【AI开发】Codex Skill 调用语法更新：由斜杠命令改为美元符号触发。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004286) |
+| **【极客工具】基于 Antigravity 与 Cloudflare Workers 部署纯本地邮箱提取器，实测 AI 全自动开发闭环工作流** | 开发工具与自动化项目：【极客工具】基于 Antigravity 与 Cloudflare Workers 部署纯本地邮箱提取器，实测 AI 全自动开发闭环工作流。涉及主题：编程开发、云服务、域名与加速。信息与资格需结合发 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004243) |
 
 ### 云算力补贴与综合福利
 
 | 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
 | --- | --- | --- | --- |
-| **【服务器特惠】RN 黑五 15 刀套餐返场，1GB 内存 20GB SSD，支持免费流量翻倍** | 产品优惠信息：【服务器特惠】RN 黑五 15 刀套餐返场，1GB 内存 20GB SSD，支持免费流量翻倍。涉及主题：续费事项、云服务、存储资源。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004180) |
-| **【免费福利】字节豆包教师专属福利：认证免费领6个月会员及AI创作额度** | 免费资源与试用活动：【免费福利】字节豆包教师专属福利：认证免费领6个月会员及AI创作额度。涉及主题：图像处理、视频应用、教育资格、支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004166) |
-| **【云服务】RackNerd 2026黑五补货：$15.98/年付 VPS 恢复有货** | 产品优惠信息：【云服务】RackNerd 2026黑五补货：$15.98/年付 VPS 恢复有货。涉及主题：云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004177) |
-| **【极客开源】前端监控平台 OpenRUM 发布：MIT 协议免费，支持千万级 PV 聚合与会话追踪** | 开发工具与自动化项目：【极客开源】前端监控平台 OpenRUM 发布：MIT 协议免费，支持千万级 PV 聚合与会话追踪。涉及主题：编程开发、开源项目、试用条件。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004191) |
-| **【开源项目】Qi：面向 AI 协作的原生自举语言，390 行 Python 种子直出 <1MB 双端编译器** | 开发工具与自动化项目：【开源项目】Qi：面向 AI 协作的原生自举语言，390 行 Python 种子直出 <1MB 双端编译器。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004189) |
-| **【AI福利】Muse AI 邀请注册赠送 10 亿词元** | 免费资源与试用活动：【AI福利】Muse AI 邀请注册赠送 10 亿词元。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004187) |
-| **【域名CDN】CF托管新顶级域名上线，FreeDNS注册永久有效且全开源** | 免费资源与试用活动：【域名CDN】CF托管新顶级域名上线，FreeDNS注册永久有效且全开源。涉及主题：编程开发、开源项目、域名与加速。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004184) |
-| **【AI福利】Verizon用户专享 Google AI Pro 免费 6 个月，期满转 10 美元/月** | 产品优惠信息：【AI福利】Verizon用户专享 Google AI Pro 免费 6 个月，期满转 10 美元/月。涉及主题：试用条件、续费事项。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004183) |
+| **【AI前沿】腾讯音乐 MusicBuddy 开放内测，首次登录赠送10,000积分用于AI歌曲生成与母带处理** | 免费资源与试用活动：【AI前沿】腾讯音乐 MusicBuddy 开放内测，首次登录赠送10,000积分用于AI歌曲生成与母带处理。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004301) |
+| **【福利资讯】阿里云云盾控制台免费杯垫领取渠道** | 免费资源与试用活动：【福利资讯】阿里云云盾控制台免费杯垫领取渠道。涉及主题：图像处理。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004271) |
+| **【云服务器】腾讯云QClaw数据迁移活动：免费领4个月2核4G云服务器详细教程** | 免费资源与试用活动：【云服务器】腾讯云QClaw数据迁移活动：免费领4个月2核4G云服务器详细教程。涉及主题：续费事项、云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-08 | [查看验真](https://www.xianrenbing.com/deal/1000004270) |
+| **【云服务器】腾讯云免费体验 2核4G服务器 1个月** | 免费资源与试用活动：【云服务器】腾讯云免费体验 2核4G服务器 1个月。涉及主题：云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004217) |
+| **【云主机白嫖】腾讯云：免费领 30 天 OpenClaw 云服务器（2核4G/1000 AI 积分），迁移成功再续 3 个月** | 免费资源与试用活动：【云主机白嫖】腾讯云：免费领 30 天 OpenClaw 云服务器（2核4G/1000 AI 积分），迁移成功再续 3 个月。涉及主题：续费事项、云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004213) |
+| **【云主机】rdp.monster 香港 VPS 新机房上线，Ryzen 9 9950X 高性能配置，9.99美元/月起** | 产品优惠信息：【云主机】rdp.monster 香港 VPS 新机房上线，Ryzen 9 9950X 高性能配置，9.99美元/月起。涉及主题：云服务、存储资源。信息与资格需结合发布日期及官方规则核实。 | 2026-12-07 | [查看验真](https://www.xianrenbing.com/deal/1000004238) |
 
 ### 常用工具与实时推送
 
