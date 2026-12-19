@@ -8,7 +8,7 @@
 > - 主流 AI 额度重置监控：[路飞AI 重置雷达 (reset.lufeiai.shop)](https://reset.lufeiai.shop/)
 
 <!-- AUTO_UPDATED_START -->
-## 今日精选清单（更新日期：2026-12-18 北京时间）
+## 今日精选清单（更新日期：2026-12-19 北京时间）
 
 本次共筛选 **28** 条高价值 AI 免费额度与优惠线报，按热度与国内可用性排序：
 
@@ -16,45 +16,34 @@
 
 | 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
 | --- | --- | --- | --- |
-| **【AI福利】蚂蚁数科 DTMaaS 免费发放 1000 Credits 额度，支持 DeepSeek/Kimi/GLM 等主流模型标准 API ** | 免费资源与试用活动：【AI福利】蚂蚁数科 DTMaaS 免费发放 1000 Credits 额度，支持 DeepSeek/Kimi/GLM 等主流模型标准 API 调用。涉及主题：兼容性。信息与资格需结合发布日期及官方规 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005219) |
-| **【AI福利】智谱 GLM Coding Plan 7天体验卡领取入口（支持 GLM-5.4）** | 免费资源与试用活动：【AI福利】智谱 GLM Coding Plan 7天体验卡领取入口（支持 GLM-5.4）。涉及主题：编程开发、试用条件。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005213) |
-| **【AI前沿】Anthropic 为 Claude 桌面端上线 Quick Write (Beta) 功能，个人账号免费开放系统级语音听写与就地改** | AI 模型与行业资讯：【AI前沿】Anthropic 为 Claude 桌面端上线 Quick Write (Beta) 功能，个人账号免费开放系统级语音听写与就地改写。涉及主题：语音处理。信息与资格需结合发布日期及官方 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005204) |
-| **【AI工具】iOS系统Siri接入Claude等第三方大模型的开源项目教程** | 开发工具与自动化项目：【AI工具】iOS系统Siri接入Claude等第三方大模型的开源项目教程。涉及主题：编程开发、开源项目、兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005199) |
-| **【开源项目】基于 GPT-6.3 Astra 与 Three.js 的浏览器端实时流式模拟飞行应用开源** | 开发工具与自动化项目：【开源项目】基于 GPT-6.3 Astra 与 Three.js 的浏览器端实时流式模拟飞行应用开源。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-17 | [查看验真](https://www.xianrenbing.com/deal/1000005188) |
-| **【极客开源】基于 ESP32-S3 与 GPT Sky 的语音交互机器人 C137-RM100 源码发布** | 开发工具与自动化项目：【极客开源】基于 ESP32-S3 与 GPT Sky 的语音交互机器人 C137-RM100 源码发布。涉及主题：语音处理、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-17 | [查看验真](https://www.xianrenbing.com/deal/1000005161) |
-| **【AI前沿】Anthropic 发布 Claude Conjectures：1亿美元科研资助池，入选项目获12万美元现金及10万美元Claude** | AI 模型与行业资讯：【AI前沿】Anthropic 发布 Claude Conjectures：1亿美元科研资助池，入选项目获12万美元现金及10万美元Claude额度。信息与资格需结合发布日期及官方规则核实。 | 2026-12-17 | [查看验真](https://www.xianrenbing.com/deal/1000005191) |
-| **【AI中转】NBAPI公益站接入社区登录，赠送10美元额度及限时兑换码** | AI 接口与中转资源：【AI中转】NBAPI公益站接入社区登录，赠送10美元额度及限时兑换码。涉及主题：兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005221) |
+| **【极客开源】纯Python零依赖工具Replica：构建个人语风库，强化Claude Code写后审核** | AI 模型与行业资讯：【极客开源】纯Python零依赖工具Replica：构建个人语风库，强化Claude Code写后审核。涉及主题：编程开发、开源项目、试用条件。信息与资格需结合发布日期及官方规则核实。 | 2026-12-19 | [查看验真](https://www.xianrenbing.com/deal/1000005302) |
+| **【AI前沿】Arena 平台限时开放 GPT-6.3-Astra-Medium 72小时免费使用** | 免费资源与试用活动：【AI前沿】Arena 平台限时开放 GPT-6.3-Astra-Medium 72小时免费使用。信息与资格需结合发布日期及官方规则核实。 | 2026-12-19 | [查看验真](https://www.xianrenbing.com/deal/1000005298) |
+| **【AI前沿】Arena 开放 72 小时限时免费直连 GPT-6.3 Astra (Medium)，免订阅免绑卡** | AI 模型与行业资讯：【AI前沿】Arena 开放 72 小时限时免费直连 GPT-6.3 Astra (Medium)，免订阅免绑卡。涉及主题：支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005282) |
+| **【AI前沿】Google 上线 Gemini Helium 模型，免费开放 1M 上下文与 5 档思考级别** | AI 模型与行业资讯：【AI前沿】Google 上线 Gemini Helium 模型，免费开放 1M 上下文与 5 档思考级别。涉及主题：上下文与长文本、图像处理、视频应用、编程开发。信息与资格需结合发布日期及官方规则 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005280) |
+| **【AI前沿】Blockworks Intel 免费领取 100 美元 API/MCP 额度，支持 Claude/ChatGPT 接入** | 免费资源与试用活动：【AI前沿】Blockworks Intel 免费领取 100 美元 API/MCP 额度，支持 Claude/ChatGPT 接入。涉及主题：编程开发、兼容性、续费事项。信息与资格需结合发布日期及官 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005279) |
+| **【AI福利】支付宝蚂蚁MaaS平台邀请注册赠送2000积分（约2-3亿DeepSeek tokens）** | 免费资源与试用活动：【AI福利】支付宝蚂蚁MaaS平台邀请注册赠送2000积分（约2-3亿DeepSeek tokens）。涉及主题：图像处理、兼容性、域名与加速。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005267) |
+| **【AI前沿】Gemini Helium 登陆 Google Antigravity 平台，面向全量用户及免费档位开放** | AI 模型与行业资讯：【AI前沿】Gemini Helium 登陆 Google Antigravity 平台，面向全量用户及免费档位开放。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005265) |
+| **【AI前沿】Claude Sheets全量上线并向免费版开放：对话生成含公式、透视表与动态滑块的协作电子表格** | AI 模型与行业资讯：【AI前沿】Claude Sheets全量上线并向免费版开放：对话生成含公式、透视表与动态滑块的协作电子表格。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005254) |
 
 ### AI 编程与开源开发工具
 
 | 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
 | --- | --- | --- | --- |
-| **【AI开发工具】Glide 免费档开放远程 MCP 接入，支持 Claude、Cursor、Codex 等主流客户端构建应用** | 免费资源与试用活动：【AI开发工具】Glide 免费档开放远程 MCP 接入，支持 Claude、Cursor、Codex 等主流客户端构建应用。涉及主题：兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005200) |
-| **【AI开发工具】开源项目 codex-mixin：基于 Rust 核心本地 AI 网关，支持多平台统一体验** | AI 模型与行业资讯：【AI开发工具】开源项目 codex-mixin：基于 Rust 核心本地 AI 网关，支持多平台统一体验。涉及主题：上下文与长文本、编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-17 | [查看验真](https://www.xianrenbing.com/deal/1000005147) |
-| **【AI开发工具】Alinea 简界：支持 BYOK 的 5 步可控 AI 产品原型工作台，导出适配 Cursor/Claude Code** | AI 模型与行业资讯：【AI开发工具】Alinea 简界：支持 BYOK 的 5 步可控 AI 产品原型工作台，导出适配 Cursor/Claude Code。涉及主题：图像处理、编程开发、兼容性、存储资源。信息与资格需 | 2026-12-17 | [查看验真](https://www.xianrenbing.com/deal/1000005154) |
-| **【AI工具】Capy 编程 Agent 免费档：桌面端0元用，3个1M上下文模型不限量，每月100评审积分，免绑卡** | 免费资源与试用活动：【AI工具】Capy 编程 Agent 免费档：桌面端0元用，3个1M上下文模型不限量，每月100评审积分，免绑卡。涉及主题：上下文与长文本、编程开发、支付方式。信息与资格需结合发布日期及官方规则核实 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005223) |
-| **【AI工具】Ateve 免费搜索 API：日限 1000 次搜索与抓取，原生支持 MCP 接入 Agent** | AI 模型与行业资讯：【AI工具】Ateve 免费搜索 API：日限 1000 次搜索与抓取，原生支持 MCP 接入 Agent。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005215) |
-| **【极客开源】开源项目 Tally 正式发布，实现手机远程监控与操作 AI 编程** | 开发工具与自动化项目：【极客开源】开源项目 Tally 正式发布，实现手机远程监控与操作 AI 编程。涉及主题：语音处理、编程开发、开源项目、兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005208) |
-
-### AI 图像、视频与多模态
-
-| 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
-| --- | --- | --- | --- |
-| **【极客开源】TG AI 机器人 Chimey：支持长期记忆、语音情感交互与微信生态接入** | 开发工具与自动化项目：【极客开源】TG AI 机器人 Chimey：支持长期记忆、语音情感交互与微信生态接入。涉及主题：多模态能力、语音处理、开源项目、兼容性。信息与资格需结合发布日期及官方规则核实。 | 2026-12-17 | [查看验真](https://www.xianrenbing.com/deal/1000005183) |
-| **【极客工具】开源 Android 应用 BrainGuard 发布：基于 GKD 分支的短视频/短剧强制拦截与防卸载方案** | 开发工具与自动化项目：【极客工具】开源 Android 应用 BrainGuard 发布：基于 GKD 分支的短视频/短剧强制拦截与防卸载方案。涉及主题：视频应用、编程开发、开源项目。信息与资格需结合发布日期及官方规则核 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005224) |
+| **【云主机】HidenCloud 长期免费容器主机：2核 Arm64 配 3GB DDR5 内存，适合部署脚本与测试服** | 免费资源与试用活动：【云主机】HidenCloud 长期免费容器主机：2核 Arm64 配 3GB DDR5 内存，适合部署脚本与测试服。涉及主题：云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-19 | [查看验真](https://www.xianrenbing.com/deal/1000005295) |
+| **【AI前沿】开源多智能体编程工具 River Pilot 上线，免费体验 Kimi K3.1 Pro** | AI 模型与行业资讯：【AI前沿】开源多智能体编程工具 River Pilot 上线，免费体验 Kimi K3.1 Pro。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-19 | [查看验真](https://www.xianrenbing.com/deal/1000005292) |
+| **【AI开发】开源多智能体编程工具 River Pilot 可免费调用 Kimi 3.1 Pro** | 免费资源与试用活动：【AI开发】开源多智能体编程工具 River Pilot 可免费调用 Kimi 3.1 Pro。涉及主题：编程开发、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005271) |
+| **【免费福利】Freepi 登录 CLI 用户 DeepSeek V4.1 Flash 等 3 款模型不限量免费，免绑卡** | 免费资源与试用活动：【免费福利】Freepi 登录 CLI 用户 DeepSeek V4.1 Flash 等 3 款模型不限量免费，免绑卡。涉及主题：兼容性、支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005255) |
+| **【免费福利】Pinata Agents 开放免费档：10 小时 Agent 运行时，支持托管 OpenClaw** | 免费资源与试用活动：【免费福利】Pinata Agents 开放免费档：10 小时 Agent 运行时，支持托管 OpenClaw。涉及主题：支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-19 | [查看验真](https://www.xianrenbing.com/deal/1000005300) |
+| **【AI开发】AgentPhone 新账号赠 5 美元额度免绑卡，支持为 AI Agent 开通美加号码及短信** | 免费资源与试用活动：【AI开发】AgentPhone 新账号赠 5 美元额度免绑卡，支持为 AI Agent 开通美加号码及短信。涉及主题：支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-19 | [查看验真](https://www.xianrenbing.com/deal/1000005299) |
 
 ### 云算力补贴与综合福利
 
 | 线报标题 | 亮点与条件摘要 | 日期 | 详情 |
 | --- | --- | --- | --- |
+| **【云资源】腾讯云Lighthouse联合WorkBuddy 0元领2核2G4M轻量服务器1个月** | 免费资源与试用活动：【云资源】腾讯云Lighthouse联合WorkBuddy 0元领2核2G4M轻量服务器1个月。涉及主题：续费事项、云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005285) |
+| **【云特惠】腾讯云国际站Free Tier：新用户免费试用Lighthouse与CVM等30余款云产品** | 产品优惠信息：【云特惠】腾讯云国际站Free Tier：新用户免费试用Lighthouse与CVM等30余款云产品。涉及主题：试用条件、支付方式、云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005268) |
+| **【免费福利】腾讯混元生图首次开通免费资源包：多版本生图各 50 次及 AI 写真额度** | 免费资源与试用活动：【免费福利】腾讯混元生图首次开通免费资源包：多版本生图各 50 次及 AI 写真额度。涉及主题：图像处理、支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005244) |
 | **【极客工具】Chrome 插件 memefun：快速生成微信/飞书/B站/知乎等社交平台梗图与聊天记录** | 开发工具与自动化项目：【极客工具】Chrome 插件 memefun：快速生成微信/飞书/B站/知乎等社交平台梗图与聊天记录。涉及主题：图像处理、视频应用、开源项目。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005209) |
-| **【实用工具】Eskimo eSIM 注册赠送 500MB 永久有效国际漫游流量** | 免费资源与试用活动：【实用工具】Eskimo eSIM 注册赠送 500MB 永久有效国际漫游流量。涉及主题：支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005222) |
-| **【AI前沿】ElevenLabs 初创资助：12个月 Scale 档全功能与3300万字符额度** | 免费资源与试用活动：【AI前沿】ElevenLabs 初创资助：12个月 Scale 档全功能与3300万字符额度。涉及主题：语音处理、支付方式。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005220) |
-| **【AI工具】Paperspace Gradient 官方免费档：0 美元使用 GPU/CPU 实例与 5GB 存储** | 免费资源与试用活动：【AI工具】Paperspace Gradient 官方免费档：0 美元使用 GPU/CPU 实例与 5GB 存储。涉及主题：存储资源。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005218) |
-| **【实用工具】Bitdefender VPN 免费领取一个月会员资格** | 免费资源与试用活动：【实用工具】Bitdefender VPN 免费领取一个月会员资格。涉及主题：试用条件。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005217) |
-| **【联名福利】千问办公任务中心联动古茗，抽奖送10万张咖啡券及百万积分** | 免费资源与试用活动：【联名福利】千问办公任务中心联动古茗，抽奖送10万张咖啡券及百万积分。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005216) |
-| **【云服务器】Vertex Nodes 推出免费 KVM VPS：2核4G内存50G盘，Discord登录免绑卡** | 免费资源与试用活动：【云服务器】Vertex Nodes 推出免费 KVM VPS：2核4G内存50G盘，Discord登录免绑卡。涉及主题：支付方式、云服务。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005214) |
-| **【AI福利】AI羊毛福利站：注册赠送2个月订阅** | 免费资源与试用活动：【AI福利】AI羊毛福利站：注册赠送2个月订阅。信息与资格需结合发布日期及官方规则核实。 | 2026-12-18 | [查看验真](https://www.xianrenbing.com/deal/1000005212) |
 
 ### 常用工具与实时推送
 
