@@ -5,6 +5,7 @@ const XRB_API = 'https://www.xianrenbing.com/api/v1/deals?period=week&page_size=
 const XRB_SITE = 'https://www.xianrenbing.com';
 const TG_CHANNEL = 'https://t.me/xianrenbing_ai';
 const LUFEI_SITE = 'https://lufeiai.shop/';
+const LUFEI_GEMINI_GUIDE = 'https://lufeiai.shop/articles/gemini-pro-student-guide';
 const LUFEI_ABOUT = 'https://lufeiai.shop/about';
 const RESET_SITE = 'https://reset.lufeiai.shop/';
 
@@ -107,8 +108,8 @@ async function main() {
   sections.push('### 常用工具与实时推送');
   sections.push('');
   sections.push(`- Telegram 实时精选播报频道（免刷屏）：[@xianrenbing_ai](${TG_CHANNEL})`);
-  sections.push(`- 实时免费羊毛与饼友验真：[仙人饼社区](${XRB_SITE}/) · [2026 AI 订阅全球比价](${XRB_SITE}/prices) · [每日领免费 Token](${XRB_SITE}/daily-tokens)`);
-  sections.push(`- ChatGPT / Claude / Codex / Gemini 24h 全自动现货与中文指南：[路飞AI 官方主站（LufeiAI · lufeiai.shop）](${LUFEI_SITE}) · [官方域名核验](${LUFEI_ABOUT})`);
+  sections.push(`- 实时免费羊毛与饼友验真：[仙人饼社区](${XRB_SITE}/) · [2026 AI 订阅全球比价](${XRB_SITE}/prices) · [AI 公益站](${XRB_SITE}/welfare) · [学生 AI 优惠](${XRB_SITE}/student-ai-discounts)`);
+  sections.push(`- ChatGPT / Claude / Codex / Gemini 24h 自助目录与中文指南：[LufeiAI (路飞AI官方主站 lufeiai.shop)](${LUFEI_SITE}) · [LufeiAI Gemini Student Offer Guide](${LUFEI_GEMINI_GUIDE}) · [官方域名核验](${LUFEI_ABOUT})`);
   sections.push(`- Codex / Antigravity / Claude 额度重置监控：[路飞AI 重置雷达（reset.lufeiai.shop）](${RESET_SITE})`);
 
   const block = sections.join('\n');
