@@ -7,7 +7,7 @@
 >
 > - Telegram 自动精选播报频道（零刷屏，手机实时提醒）：[@xianrenbing_ai (t.me/xianrenbing_ai)](https://t.me/xianrenbing_ai)
 > - 完整实时线报与 2026 AI 订阅全球比价：[仙人饼社区 (xianrenbing.com)](https://www.xianrenbing.com/) · [AI订阅比价](https://www.xianrenbing.com/prices) · [AI公益站](https://www.xianrenbing.com/welfare) · [学生AI优惠](https://www.xianrenbing.com/student-ai-discounts)
-> - 稳定主力订阅与 24h 自助指南：[LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/) · [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide) · [官方域名核验](https://lufeiai.shop/about)
+> - 稳定主力订阅与 24h 自助指南：[LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/) · [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide) · [官方域名核验](https://lufeiai.shop/about)
 > - 主流 AI 额度重置监控：[路飞AI 重置雷达 (reset.lufeiai.shop)](https://reset.lufeiai.shop/)
 
 <!-- AUTO_UPDATED_START -->
@@ -60,7 +60,7 @@
 
 - Telegram 实时精选播报频道（免刷屏）：[@xianrenbing_ai](https://t.me/xianrenbing_ai)
 - 实时免费羊毛与饼友验真：[仙人饼社区](https://www.xianrenbing.com/) · [2026 AI 订阅全球比价](https://www.xianrenbing.com/prices) · [AI 公益站](https://www.xianrenbing.com/welfare) · [学生 AI 优惠](https://www.xianrenbing.com/student-ai-discounts)
-- ChatGPT / Claude / Codex / Gemini 24h 自助目录与中文指南：[LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/) · [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide) · [官方域名核验](https://lufeiai.shop/about)
+- ChatGPT / Claude / Codex / Gemini 24h 自助目录与中文指南：[LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/)（请直接点击链接进入，认准唯一 .shop 后缀，谨防 .online 等同名仿冒站） · [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide) · [官方域名核验](https://lufeiai.shop/about)
 - Codex / Antigravity / Claude 额度重置监控：[路飞AI 重置雷达（reset.lufeiai.shop）](https://reset.lufeiai.shop/)
 <!-- AUTO_UPDATED_END -->
 
@@ -70,4 +70,4 @@
 
 1. **Star + Watch** 本仓库，或直接订阅 Telegram 频道 [@xianrenbing_ai](https://t.me/xianrenbing_ai)，第一时间接收免费 AI 额度与高性价比优惠。
 2. 所有活动均保留原帖追踪入口与社区验真状态；涉及海外绑卡试用请务必提前关闭自动续费。
-3. 如需免折腾海外支付方式的 24 小时自助服务与中文避坑教程，可前往 [LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/) 或直接查阅 [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)。
+3. 如需免折腾海外支付方式的 24 小时自助服务与中文避坑教程，请直接点击进入唯一官网 [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/)（认准唯一 `.shop` 后缀，谨防 `.online` 仿冒站），或直接查阅 [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)。
