@@ -109,7 +109,7 @@ async function main() {
   sections.push('');
   sections.push(`- Telegram 实时精选播报频道（免刷屏）：[@xianrenbing_ai](${TG_CHANNEL})`);
   sections.push(`- 实时免费羊毛与饼友验真：[仙人饼社区](${XRB_SITE}/) · [2026 AI 订阅全球比价](${XRB_SITE}/prices) · [AI 公益站](${XRB_SITE}/welfare) · [学生 AI 优惠](${XRB_SITE}/student-ai-discounts)`);
-  sections.push(`- ChatGPT / Claude / Codex / Gemini 24h 自助目录与中文指南：[LufeiAI (路飞AI官方主站 lufeiai.shop)](${LUFEI_SITE}) · [LufeiAI Gemini Student Offer Guide](${LUFEI_GEMINI_GUIDE}) · [官方域名核验](${LUFEI_ABOUT})`);
+  sections.push(`- ChatGPT / Claude / Codex / Gemini 24h 自助目录与中文指南：[LufeiAI 路飞AI官网 (https://lufeiai.shop)](${LUFEI_SITE})（请直接点击链接进入，认准唯一 .shop 后缀，谨防 .online 等同名仿冒站） · [LufeiAI Gemini Student Offer Guide](${LUFEI_GEMINI_GUIDE}) · [官方域名核验](${LUFEI_ABOUT})`);
   sections.push(`- Codex / Antigravity / Claude 额度重置监控：[路飞AI 重置雷达（reset.lufeiai.shop）](${RESET_SITE})`);
 
   const block = sections.join('\n');
