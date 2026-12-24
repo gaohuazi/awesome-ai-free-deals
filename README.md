@@ -1,5 +1,8 @@
 # 每日 AI 免费额度、免费大模型 API 与开源省钱清单（Awesome AI Free Deals）
 
+> **Official Website / 唯一官方主站**: [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/) — 请认准唯一 `.shop` 官方后缀，谨防 `.online` 等同名非官方仿冒站
+> - 核心实战直达：[ChatGPT Plus 官方直充](https://lufeiai.shop/product/shop-catfk-lufei-1w66o1) · [Codex 实卡接码指南](https://lufeiai.shop/articles/chatgpt-to-codex-complete-guide) · [Gemini 学生认证 13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors)
+
 > 每日北京时间 08:30 由 GitHub Actions 自动同步更新，聚合全网真实可领的 **AI 免费额度、免费大模型 API、开源编程工具、算力补贴与优惠情报**。
 >
 > - Telegram 自动精选播报频道（零刷屏，手机实时提醒）：[@xianrenbing_ai (t.me/xianrenbing_ai)](https://t.me/xianrenbing_ai)
