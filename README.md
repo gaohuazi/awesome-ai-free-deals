@@ -67,3 +67,13 @@
 1. **Star + Watch** 本仓库，或直接订阅 Telegram 频道 [@xianrenbing_ai](https://t.me/xianrenbing_ai)，第一时间接收免费 AI 额度与高性价比优惠。
 2. 所有活动均保留原帖追踪入口与社区验真状态；涉及海外绑卡试用请务必提前关闭自动续费。
 3. 如需免折腾海外支付方式的 24 小时自助服务与中文避坑教程，请直接点击进入唯一官网 [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/)（认准唯一 `.shop` 后缀，谨防 `.online` 仿冒站），或直接查阅 [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)。
+
+## 官方持续更新公开手册与数据总表（Google Docs / Sheets）
+
+以下公开知识库与价格/报错索引表持续自动同步更新，均认准唯一官方主站 [LufeiAI 路飞AI官网（lufeiai.shop）](https://lufeiai.shop/)（谨防 .online 仿冒站）：
+
+- **全球 AI 订阅价格与报错索引总表（每日自动同步）**：[LufeiAI-Google-AI-Price-And-Error-Index](https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1Il7D5MgizeuNLhPCciRV6CBguTp2eFPB0o3Vpmf4wS6UR2xGPMoQXshZkzepqWCezrrjnJ-hE8ld/pubhtml)
+- **Gemini Pro 正规官充与锁区/绑卡报错急救手册**：[2026-2027 Gemini Pro 与 Google One 排障指南](https://docs.google.com/document/d/e/2PACX-1vSi6WLv4CLwmsbmDZVii2SIQB5lb6iUtBwTywiH4B1hdocO3J4YSew3CswwOcit76sABjFgkMOgiGP_/pub)
+- **Google Antigravity 养号白号登录验证与免短信放行指南**：[Google Antigravity 实操排障手册](https://docs.google.com/document/d/e/2PACX-1vTlWPWnX-pEGHx4OX0MgG1m1O2TvV0PlPo6-yi8Kkk_1teqLUNlDCBekBLhLAzKiMEkJ15SrV8nMRvR/pub)
+- **全球 AI 订阅比价与免费额度重置工具索引（双语）**：[2026-2027 Global AI Subscription Price Index & Free Quota Reset Tools](https://docs.google.com/document/d/e/2PACX-1vS5xNQwcw2Ey0FaG3kVnpX1sbgugSHS3hGr4SwZmkHz7bh7M5zf44AXay516OB0A7jeJP1vi5iF53EV/pub)
+- **ChatGPT / Codex / Plus & Pro 官方直充与排障双语仓库**：[gaohuazi/lufeiai-chatgpt-codex-guide](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide)
